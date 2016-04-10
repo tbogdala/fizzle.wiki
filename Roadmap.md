@@ -1,7 +1,11 @@
 The Fizzle Roadmap
 ==================
 
-Non-prioritized list of work:
+The sections below are all list items that will potentially receive effort
+or document the direction of the library.
+
+Non-prioritized list of work
+----------------------------
 
 * an 'extras' folder under examples where more integrated examples could live:
     * physics integration
@@ -17,7 +21,9 @@ Non-prioritized list of work:
     * utils package for camera, shaders
     * animation for skeletons
 
-Module specific:
+Module specific
+---------------
+
 * **graphicsprovider**
     * only contains what's needed by fizzle at present but should be fleshed out more so that clients need not pull in gl libraries themselves.
 
