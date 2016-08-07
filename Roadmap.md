@@ -4,6 +4,13 @@ The Fizzle Roadmap
 The sections below are all list items that will potentially receive effort
 or document the direction of the library.
 
+Push for tagged releases
+------------------------
+
+* The 'development' branch is going through large API breaks in order to get ready
+for tagged releases. The idea is that I will still potentially break API's 
+until we get to v1.0, but at least there will be a change log and update guide.
+
 Non-prioritized list of work
 ----------------------------
 
@@ -13,13 +20,6 @@ Non-prioritized list of work
 
 * long-form written tutorials on how to set things up and get things working
 
-* consider making the following areas their own sub-package:
-    * components
-    * fonts
-    * textures
-    * renderables (and primitives)
-    * utils package for camera, shaders
-    * animation for skeletons
 
 Module specific
 ---------------
@@ -29,16 +29,3 @@ Module specific
 
 * **input/glfwinput**
     * better joystick management to handle detection of joysticks and plug/unplug events
-
-* **ui**
-    * themes
-        * shader registry that can provide custom shaders for widgets
-        * textures if necessary
-        * custom draw and renderable creation functions that can be set by client code
-    * widget work needed:
-        * visible/not-visible flags
-        * vertical/horizontal layout widget
-        * edit fields
-        * multiline label fields
-        * numerical sliders
-
